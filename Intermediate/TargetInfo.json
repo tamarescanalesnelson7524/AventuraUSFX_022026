@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "AventuraUSFX_022026",
+			"Path": "C:\\Users\\nelson\\Desktop\\3ro semestre\\SIS 457 PROGRAMACION ABANSADA\\AventuraUSFX_022026\\Source\\AventuraUSFX_022026.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "AventuraUSFX_022026Editor",
+			"Path": "C:\\Users\\nelson\\Desktop\\3ro semestre\\SIS 457 PROGRAMACION ABANSADA\\AventuraUSFX_022026\\Source\\AventuraUSFX_022026Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

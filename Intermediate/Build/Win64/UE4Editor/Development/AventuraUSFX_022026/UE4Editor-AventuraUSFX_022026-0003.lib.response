@@ -1,0 +1,23 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-AventuraUSFX_022026-0003.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\AventuraUSFX_022026Editor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026GameMode.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026Pawn.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026Projectile.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\Enemigo.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\MyActor.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026.init.gen.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026GameMode.gen.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026Pawn.gen.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\AventuraUSFX_022026Projectile.gen.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\Enemigo.gen.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\MyActor.gen.cpp.obj"
+"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\Default.rc2.res"
+/OUT:"C:\Users\nelson\Desktop\3ro semestre\SIS 457 PROGRAMACION ABANSADA\AventuraUSFX_022026\Intermediate\Build\Win64\UE4Editor\Development\AventuraUSFX_022026\UE4Editor-AventuraUSFX_022026-0003.lib"

@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\AventuraUSFX_022026.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{577EF9C8-B393-47AA-96B5-FCC7D6CA030F}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\AventuraUSFX_022026.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\AventuraUSFX_022026Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{747C2302-E629-4AED-A0D0-FAC04C44E1B9}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\AventuraUSFX_022026">
+      <UniqueIdentifier>{80AE32B4-BF5D-44DA-B3DD-5405F7D25EA4}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026.Build.cs">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026.cpp">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026.h">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026GameMode.cpp">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026GameMode.h">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026Pawn.cpp">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026Pawn.h">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026Projectile.cpp">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AventuraUSFX_022026\AventuraUSFX_022026Projectile.h">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\AventuraUSFX_022026\Enemigo.cpp">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AventuraUSFX_022026\Enemigo.h">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\AventuraUSFX_022026\MyActor.cpp">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\AventuraUSFX_022026\MyActor.h">
+      <Filter>Source\AventuraUSFX_022026</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
